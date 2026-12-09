@@ -16,4 +16,4 @@ app.use((err, _req, res, _next) => {
   res.status(500).json({ error: 'Error interno del servidor.' });
 });
 
-app.listen(port, () => console.log(`API disponible en http://localhost:${port}`));
+app.listen(port, '0.0.0.0', () => console.log(`API disponible en el puerto ${port}`));
